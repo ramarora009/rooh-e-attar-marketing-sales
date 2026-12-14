@@ -13,7 +13,11 @@ The team reported sales revenue of **INR 51,650**.
 
 ## Report
 
-[Open the original presentation](https://ramarora09.com/documents/Rooh-e-Attar_Marketing_Sales.pptx).
+[Open the presentation in this repository](documents/Rooh-e-Attar_Marketing_Sales.pptx) · [Portfolio copy](https://ramarora09.com/documents/Rooh-e-Attar_Marketing_Sales.pptx).
+
+## Project preview
+
+![Rooh-e-Attar fragrance branding and promotional product visuals from the marketing presentation](assets/projects/rooh-e-attar.jpg)
 
 ## Portfolio and attribution
 
